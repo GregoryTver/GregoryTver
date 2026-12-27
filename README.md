@@ -2,6 +2,8 @@
 
 Кодю вайбом: беру бриф, веду ИИ-агента (ZCode · Codex) по шагам — и довожу до настоящего релиза: тесты, Docker, живой сайт, публикация. Агент печатает код — я держу вайб, требования и приёмку результата.
 
+> 📌 **Полная версия портфолио** — задача → что сделал → демо по каждому из 18 проектов: **[portfolio.md](portfolio.md)**
+
 ![Python](https://img.shields.io/badge/Python-stdlib%20%7C%20Flask-3776AB?logo=python&logoColor=white)
 ![Frontend](https://img.shields.io/badge/HTML%2FCSS%2FJS-no%20build%2C%20no%20deps-E34F26?logo=html5&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker%20Compose-healthcheck%20in%20every%20repo-2496ED?logo=docker&logoColor=white)
